@@ -1,0 +1,5 @@
+/corednsvet
+*.exe
+*.out
+coverage.out
+.DS_Store
